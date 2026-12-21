@@ -1,195 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.biosswine.com/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/"/>
+    <loc>https://www.biosswine.com/it/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/"/>
   </url>
   <url>
     <loc>https://www.biosswine.com/en/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/"/>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/"/>
   </url>
   <url>
     <loc>https://www.biosswine.com/de/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/"/>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/enoturismo/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/enoturismo/"/>
+    <loc>https://www.biosswine.com/it/enoturismo/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/enoturismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wine-tastings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weinverkostung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wine-tastings/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/enoturismo/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/enoturismo/"/>
+    <loc>https://www.biosswine.com/en/wine-tastings/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/enoturismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wine-tastings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weinverkostung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wine-tastings/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/enoturismo/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/enoturismo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/enoturismo/"/>
+    <loc>https://www.biosswine.com/de/weinverkostung/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/enoturismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wine-tastings/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weinverkostung/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wine-tastings/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/1509rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509rose/"/>
+    <loc>https://www.biosswine.com/it/vini/1509-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/1509rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509rose/"/>
+    <loc>https://www.biosswine.com/en/wines/1509-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/1509rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509rose/"/>
+    <loc>https://www.biosswine.com/de/weine/1509-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/1509blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509blancdenoirs/"/>
+    <loc>https://www.biosswine.com/it/vini/1509-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/1509blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509blancdenoirs/"/>
+    <loc>https://www.biosswine.com/en/wines/1509-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/1509blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/1509blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/1509blancdenoirs/"/>
+    <loc>https://www.biosswine.com/de/weine/1509-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/150971125rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/150971125rose/"/>
+    <loc>https://www.biosswine.com/it/vini/1509-71125-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/150971125rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/150971125rose/"/>
+    <loc>https://www.biosswine.com/en/wines/1509-71125-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/150971125rose/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/150971125rose/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/150971125rose/"/>
+    <loc>https://www.biosswine.com/de/weine/1509-71125-rose/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/1509-71125-rose/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/1509-71125-rose/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/529blancdeblancs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/529blancdeblancs/"/>
+    <loc>https://www.biosswine.com/it/vini/529-blancdeblancs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/529blancdeblancs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/529blancdeblancs/"/>
+    <loc>https://www.biosswine.com/en/wines/529-blancdeblancs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/529blancdeblancs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/529blancdeblancs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/529blancdeblancs/"/>
+    <loc>https://www.biosswine.com/de/weine/529-blancdeblancs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/529-blancdeblancs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/529-blancdeblancs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/71125blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/71125blancdenoirs/"/>
+    <loc>https://www.biosswine.com/it/vini/71125-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/71125blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/71125blancdenoirs/"/>
+    <loc>https://www.biosswine.com/en/wines/71125-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/71125blancdenoirs/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/71125blancdenoirs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/71125blancdenoirs/"/>
+    <loc>https://www.biosswine.com/de/weine/71125-blancdenoirs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/71125-blancdenoirs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/71125-blancdenoirs/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/affinato/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/affinato/"/>
+    <loc>https://www.biosswine.com/it/vini/affinato/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/affinato/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/en/affinato/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/affinato/"/>
+    <loc>https://www.biosswine.com/en/wines/affinato/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/affinato/"/>
   </url>
   <url>
-    <loc>https://www.biosswine.com/de/affinato/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/affinato/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/affinato/"/>
+    <loc>https://www.biosswine.com/de/weine/affinato/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/vini/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/wines/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/weine/affinato/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/wines/affinato/"/>
   </url>
 </urlset>

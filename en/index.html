@@ -6,10 +6,10 @@
   <title>BiòSS — Metodo Classico winery in Castelvetro di Modena</title>
   <meta name="description" content="BiòSS makes Metodo Classico SoloUva sparkling wine from native grapes: Lambrusco Grasparossa, Lambrusco di Sorbara and Trebbiano Modenese. Winery visits and tastings in Castelvetro di Modena.">
   <link rel="canonical" href="https://www.biosswine.com/en/">
-  <link rel="alternate" hreflang="it" href="https://www.biosswine.com/">
+  <link rel="alternate" hreflang="it" href="https://www.biosswine.com/it/">
   <link rel="alternate" hreflang="en" href="https://www.biosswine.com/en/">
   <link rel="alternate" hreflang="de" href="https://www.biosswine.com/de/">
-  <link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.biosswine.com/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="BiòSS">
   <meta property="og:locale" content="en_GB">
@@ -72,13 +72,15 @@
     "name": "Tasting in the cellar",
     "price": "20",
     "priceCurrency": "EUR",
-    "url": "https://www.biosswine.com/enoturismo/",
+    "url": "https://www.biosswine.com/en/wine-tastings/",
     "description": "2 wines and something to nibble, about 1 hour, in Italian, English or German, by appointment."
   }
 }
   </script>
   <meta name="theme-color" content="#F6F2EA">
-  <link rel="icon" type="image/png" href="../assets/logo-mark.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -105,7 +107,7 @@
   <header class="header" id="header">
     <nav class="nav nav--left" aria-label="Main">
       <div class="nav__drop">
-        <a href="#chi-siamo" data-i18n="nav.chi">About us</a>
+        <a href="#chi-siamo" data-i18n="nav.chi">About us</a><svg class="nav__drop-ico" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
         <ul class="nav__sub">
           <li><a href="#identita" data-i18n="nav.identita">Identity</a></li>
           <li><a href="#storia" data-i18n="nav.storia">Our story</a></li>
@@ -114,7 +116,7 @@
       </div>
       <a href="#vini" data-i18n="nav.vini">Wines</a>
       <a href="#contatti" data-i18n="nav.contatti">Contact</a>
-      <a href="enoturismo/" class="nav__cta nav__cta--box" data-i18n="nav.visite">Book a visit</a>
+      <a href="wine-tastings/" class="nav__cta nav__cta--box" data-i18n="nav.visite">Book a visit</a>
     </nav>
     <a href="#top" class="header__logo" aria-label="BiòSS — back to top">
       <span class="brand__mark"><svg class="brand__ink" aria-hidden="true" focusable="false"><use href="#logo-mark"/></svg></span>
@@ -127,7 +129,7 @@
       <div class="lang" id="lang">
         <button type="button" class="lang__toggle" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-controls="langList" aria-label="Lingua / Language / Sprache"><span id="langCurrent">EN</span><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button>
         <ul class="lang__list" id="langList" hidden>
-          <li><a href="../" data-lang="it" hreflang="it" lang="it"><b>IT</b> Italiano</a></li>
+          <li><a href="../it/" data-lang="it" hreflang="it" lang="it"><b>IT</b> Italiano</a></li>
           <li><a href="./" aria-current="true" data-lang="en" hreflang="en" lang="en"><b>EN</b> English</a></li>
           <li><a href="../de/" data-lang="de" hreflang="de" lang="de"><b>DE</b> Deutsch</a></li>
         </ul>
@@ -150,7 +152,7 @@
       <a href="#oggi" class="menu__sub" data-i18n="nav.oggi">Today</a>
       <a href="#vini" data-i18n="nav.vini">Wines</a>
       <a href="#contatti" data-i18n="nav.contatti">Contact</a>
-      <a href="enoturismo/" data-i18n="nav.visite">Book a visit</a>
+      <a href="wine-tastings/" data-i18n="nav.visite">Book a visit</a>
     </nav>
     <div class="menu__icons">
       <a href="https://www.instagram.com/bioss.wine/" class="nav__icon" target="_blank" rel="noopener" aria-label="Instagram @bioss.wine"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" class="fill"/></svg></a>
@@ -264,64 +266,64 @@
       </div>
       <ul class="wines__list">
         <li class="wine reveal">
-          <a class="wine__link" href="1509rose/">
+          <a class="wine__link" href="wines/1509-rose/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-150-9-rose.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.parcel">Parcel</p>
             <h3 class="wine__name">150<sup>/9</sup></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t3">Rosé · pas dosé</em><br><span data-i18n="wi.g2">Grasparossa</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d3">Grasparossa. Metodo Classico. Rosé. Perfect for any occasion, from lunch to dinner to aperitivo.<br>Sounds like Foxy Lady - Jimi Hendrix</p>
-          <a class="wine__more" href="1509rose/" aria-label="150/9 rosé"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/1509-rose/" aria-label="150/9 rosé"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
         <li class="wine reveal">
-          <a class="wine__link" href="1509blancdenoirs/">
+          <a class="wine__link" href="wines/1509-blancdenoirs/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-150-9-bdn.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.parcel">Parcel</p>
             <h3 class="wine__name">150<sup>/9</sup></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t2">Blanc de noirs · pas dosé</em><br><span data-i18n="wi.g2">Grasparossa</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d2">Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.<br>Sounds like Walk on the Wild Side - Lou Reed</p>
-          <a class="wine__more" href="1509blancdenoirs/" aria-label="150/9 blanc de noirs"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/1509-blancdenoirs/" aria-label="150/9 blanc de noirs"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
         <li class="wine reveal">
-          <a class="wine__link" href="150971125rose/">
+          <a class="wine__link" href="wines/1509-71125-rose/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-150-711.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.parcels">Two parcels</p>
             <h3 class="wine__name">150<sup>9</sup> <span class="diamond" aria-label="and">◆</span> 711<sup>25</sup></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t3">Rosé · pas dosé</em><br><span data-i18n="wi.g5">Grasparossa and Sorbara</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d5">Grasparossa and Sorbara married, not blended. Metodo Classico. Also known as Satan in Church. It couldn't be done, but we did it.<br>Sounds like Anti-Pope - The Damned</p>
-          <a class="wine__more" href="150971125rose/" aria-label="150/9 ◆ 711/25 rosé"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/1509-71125-rose/" aria-label="150/9 ◆ 711/25 rosé"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
         <li class="wine reveal">
-          <a class="wine__link" href="529blancdeblancs/">
+          <a class="wine__link" href="wines/529-blancdeblancs/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-52-9.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.parcel">Parcel</p>
             <h3 class="wine__name">52<sup>/9</sup></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t1">Blanc de blancs · pas dosé</em><br><span data-i18n="wi.g1">Trebbiano Modenese and Trebbiano di Spagna</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d1">Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and spacious with long ageing.<br>Sounds like Helter Skelter - The Beatles</p>
-          <a class="wine__more" href="529blancdeblancs/" aria-label="52/9 blanc de blancs"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/529-blancdeblancs/" aria-label="52/9 blanc de blancs"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
         <li class="wine reveal">
-          <a class="wine__link" href="71125blancdenoirs/">
+          <a class="wine__link" href="wines/71125-blancdenoirs/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-711-25.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.parcel">Parcel</p>
             <h3 class="wine__name">711<sup>/25</sup></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t2">Blanc de noirs · pas dosé</em><br><span data-i18n="wi.g4">Sorbara</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d4">Sorbara. Metodo Classico. Fresh yet soft. Unusual, because it is made in the hills.<br>Sounds like Ziggy Stardust - David Bowie</p>
-          <a class="wine__more" href="71125blancdenoirs/" aria-label="711/25 blanc de noirs"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/71125-blancdenoirs/" aria-label="711/25 blanc de noirs"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
         <li class="wine reveal">
-          <a class="wine__link" href="affinato/">
+          <a class="wine__link" href="wines/affinato/">
             <figure class="img img--bottle img--vetrina"><img src="../assets/img/vetrina-affinato.webp" alt="" width="900" height="1350" loading="lazy"></figure>
             <p class="wine__parcel" data-i18n="wi.fab">FAB method</p>
             <h3 class="wine__name wine__name--text">L&#39;Affinato <small>ancestrale</small></h3>
           </a>
           <p class="wine__kind"><em data-i18n="wi.t6">Fermented and aged in the bottle</em><br><span data-i18n="wi.g6">Grasparossa</span></p>
           <p class="wine__type wine__type--desc" data-i18n="wi.d6">Ancestral Grasparossa. Sparkling, red, tannic. The black sheep of the family. Made to cut through the richness of tortellini in brodo.<br>Sounds like London Calling - The Clash</p>
-          <a class="wine__more" href="affinato/" aria-label="L'Affinato ancestrale"><span data-i18n="wi.more">Discover the wine</span> →</a>
+          <a class="wine__more" href="wines/affinato/" aria-label="L'Affinato ancestrale"><span data-i18n="wi.more">Discover the wine</span> →</a>
         </li>
       </ul>
     </section>
@@ -386,7 +388,7 @@
         <h2 class="display display--xl" id="visit-h" data-i18n="vi.h">Visits and tastings</h2>
         <p class="body" data-i18n="vi.p">Come and visit us at the winery! With a walk through the vineyard and a tour of the cellar, we’ll tell you our story, our philosophy and everything that goes on behind the scenes of our wines. With glasses of wine and small bites, of course. Our Metodo Classico is meant to be enjoyed in good company!</p>
         <div class="visit__cta">
-          <a class="btn btn--solid" href="enoturismo/" data-i18n="nav.visite">Book a visit</a>
+          <a class="btn btn--solid" href="wine-tastings/" data-i18n="nav.visite">Book a visit</a>
         </div>
       </div>
       <div class="visit__imgs">
@@ -429,7 +431,7 @@
     <span class="footer__logo-v" role="img" aria-label="BiòSS — The sparkling wines of Castelvetro"><svg class="fv-bioss" aria-hidden="true" focusable="false"><use href="#logo-v-bioss"/></svg><svg class="fv-motto" aria-hidden="true" focusable="false"><use href="#logo-v-motto"/></svg><svg class="fv-mark" aria-hidden="true" focusable="false"><use href="#logo-mark"/></svg></span>
     <div class="ftn">
       <ul class="ftn__azioni">
-        <li><a href="enoturismo/"><span data-i18n="ftn.eno">Wine tourism</span><span class="ftn__cta"><span data-i18n="ftn.prenota">Book</span> →</span></a></li>
+        <li><a href="wine-tastings/"><span data-i18n="ftn.eno">Wine tourism</span><span class="ftn__cta"><span data-i18n="ftn.prenota">Book</span> →</span></a></li>
         <li><a href="#contatti"><span data-i18n="ftn.cantiniere">Rent-a-Winemaker</span><span class="ftn__cta"><span data-i18n="ftn.prenota">Book</span> →</span></a></li>
         <li><a href="#contatti"><span data-i18n="ftn.contatti">Contact</span><span class="ftn__cta">→</span></a></li>
       </ul>
@@ -442,8 +444,8 @@
       </div>
       <div class="ftn__aiuto">
         <ul>
-          <li><a href="privacy.html" data-i18n="ftn.privacy">Privacy Policy</a></li>
-          <li><a href="privacy.html#cookie" data-i18n="ftn.cookie">Cookie Policy</a></li>
+          <li><a href="privacy/" data-i18n="ftn.privacy">Privacy Policy</a></li>
+          <li><a href="privacy/#cookie" data-i18n="ftn.cookie">Cookie Policy</a></li>
         </ul>
       </div>
       <div class="ftn__social">

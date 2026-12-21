@@ -491,7 +491,7 @@ T("vino.visit",
   `Im Weingut verkosten`);
 T("vino.pdf",
   `Scarica la scheda tecnica (PDF)`,
-  `Download the technical sheet (PDF, Italian)`,
+  `Download the technical sheet (PDF)`,
   `Technisches Datenblatt herunterladen (PDF, auf Italienisch)`);
 T("vino.others",
   `Gli altri vini`,
@@ -1481,9 +1481,15 @@ T("mu.l4", `bollicine, almeno, nate da ogni BiòSS-ape`, `bubbles, at least, fro
 
 /* >>> PROVA pagina vino (generato) */
 T("52-9.suona", "Suona come: Helter Skelter - The Beatles", "Sounds like: Helter Skelter - The Beatles", "Klingt wie: Helter Skelter - The Beatles");
+T("52-9.vetrina", "Il Trebbiano Modenese dà l'acidità. Il Trebbiano di Spagna ci mette la ciccia. Metodo Classico. Fresco, agrumato e spaziale sui lunghi affinamenti.", "Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and spacious with long ageing.", "Der Trebbiano Modenese bringt die Säure. Der Trebbiano di Spagna bringt Fleisch auf die Rippen. Metodo Classico. Frisch, zitrusfruchtig – und nach langer Reife einfach galaktisch.");
 T("150-9-blanc-de-noirs.suona", "Suona come: Walk on the Wild Side - Lou Reed", "Sounds like: Walk on the Wild Side - Lou Reed", "Klingt wie: Walk on the Wild Side - Lou Reed");
+T("150-9-blanc-de-noirs.vetrina", "Grasparossa. Metodo Classico. Ma blanc de noirs. Se non te lo dicono sembra di bere champagne.", "Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.", "Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.");
 T("150-9-rose.suona", "Suona come: Foxy Lady - Jimi Hendrix", "Sounds like: Foxy Lady - Jimi Hendrix", "Klingt wie: Foxy Lady - Jimi Hendrix");
+T("150-9-rose.vetrina", "Grasparossa. Metodo Classico. Rosé. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.", "Grasparossa. Metodo Classico. Rosé. Perfect for any occasion, from lunch to dinner to aperitivo.", "Grasparossa. Metodo Classico. Rosé. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.");
 T("711-25.suona", "Suona come: Ziggy Stardust - David Bowie", "Sounds like: Ziggy Stardust - David Bowie", "Klingt wie: Ziggy Stardust - David Bowie");
+T("711-25.vetrina", "Sorbara. Metodo Classico. Fresco ma morbido. Strano perché fatto in collina.", "Sorbara. Metodo Classico. Fresh yet soft. Unusual, because it is made in the hills.", "Sorbara. Metodo Classico. Frisch, aber weich. Ungewöhnlich, weil er in den Hügeln entsteht.");
 T("150-9-711-25.suona", "Suona come: Anti-Pope - The Damned", "Sounds like: Anti-Pope - The Damned", "Klingt wie: Anti-Pope - The Damned");
+T("150-9-711-25.vetrina", "Grasparossa e Sorbara maritati, non assemblati. Metodo Classico. Detto anche Satana in Chiesa. Non si poteva fare ma l'abbiamo fatto.", "Grasparossa and Sorbara married, not blended. Metodo Classico. Also known as Satan in Church. It couldn't be done, but we did it.", "Grasparossa und Sorbara – vermählt, nicht verschnitten. Metodo Classico. Auch „Satan in der Kirche“ genannt. Eigentlich undenkbar – wir haben es trotzdem getan.");
 T("affinato.suona", "Suona come: London Calling - The Clash", "Sounds like: London Calling - The Clash", "Klingt wie: London Calling - The Clash");
+T("affinato.vetrina", "Grasparossa ancestrale. Frizzante, rosso, tannico. La pecora nera del gruppo. Nasce per sgrassare il brodo dei tortellini.", "Ancestral Grasparossa. Sparkling, red, tannic. The black sheep of the family. Made to cut through the richness of tortellini in brodo.", "Grasparossa nach der Ancestrale-Methode. Perlend, rot, tanninreich. Das schwarze Schaf der Familie. Geboren, um der Tortellini-Brühe das Fett zu nehmen.");
 /* <<< PROVA pagina vino */
