@@ -178,25 +178,25 @@ T("wi.t2",
   `Blanc de noirs · pas dosé`,
   `Blanc de Noirs · pas dosé`);
 T("wi.g2",
-  `Grasparossa`,
-  `Grasparossa`,
-  `Grasparossa`);
+  `Lambrusco Grasparossa`,
+  `Lambrusco Grasparossa`,
+  `Lambrusco Grasparossa`);
 T("wi.t3",
-  `Rosé · pas dosé`,
-  `Rosé · pas dosé`,
-  `Rosé · pas dosé`);
+  `Rosé nature · pas dosé`,
+  `Rosé nature · pas dosé`,
+  `Rosé nature · pas dosé`);
 T("wi.g4",
-  `Sorbara`,
-  `Sorbara`,
-  `Sorbara`);
+  `Lambrusco di Sorbara`,
+  `Lambrusco di Sorbara`,
+  `Lambrusco di Sorbara`);
 T("wi.parcels",
   `Due particelle`,
   `Two parcels`,
   `Zwei Parzellen`);
 T("wi.g5",
-  `Grasparossa e Sorbara`,
-  `Grasparossa and Sorbara`,
-  `Grasparossa und Sorbara`);
+  `Lambrusco Grasparossa e Lambrusco di Sorbara`,
+  `Lambrusco Grasparossa and Lambrusco di Sorbara`,
+  `Lambrusco Grasparossa und Lambrusco di Sorbara`);
 T("wi.fab",
   `Metodo FAB`,
   `FAB method`,
@@ -206,9 +206,9 @@ T("wi.t6",
   `Fermented and aged in the bottle`,
   `In der Flasche vergoren und gereift`);
 T("wi.g6",
-  `Grasparossa`,
-  `Grasparossa`,
-  `Grasparossa`);
+  `Lambrusco Grasparossa`,
+  `Lambrusco Grasparossa`,
+  `Lambrusco Grasparossa`);
 
 /* ---------- HOME · VISITE E DEGUSTAZIONI ---------- */
 
@@ -219,9 +219,9 @@ T("sc.eye",
   `Our choices`,
   `Unsere Entscheidungen`);
 T("sc.2p",
-  `<p>Niente zucchero aggiunto. Nessun velo di dolcezza steso sopra una durezza, nessuna carezza aggiunta all'ultimo momento per rendere il sorso più facile. Lo zero dosaggio non è una moda, è un'ammissione: questo vino verrà bevuto esattamente com'è nato, con la sua acidità che taglia, la sua tensione che non si rilassa, le sue asperità che non abbiamo voluto limare.</p><p>È come presentarsi senza trucco. Puoi farlo solo se hai lavorato bene prima — in vigna, alla vendemmia, alla pressa. Non c'è un secondo tempo in cui rimediare. Il dosaggio è l'ultima possibilità di perdonarsi, e noi abbiamo scelto di non prenderla.</p>`,
-  `<p>No added sugar. No veil of sweetness laid over a hard edge, no last-minute caress to make it go down easier. Zero dosage isn’t a trend, it’s a statement: this wine reaches your glass exactly as it was born, with its cutting acidity, its tension that never lets up, the rough edges we chose not to smooth.</p><p>It’s like showing up without make-up. You can only do it if you’ve done the work beforehand — in the vineyard, at harvest, at the press. There’s no extra time to put things right. Dosage is the last chance to forgive yourself. We chose not to take it.</p>`,
-  `<p>Kein zugesetzter Zucker. Kein Schleier aus Süße, der Härten überdeckt, keine Streicheleinheit in letzter Minute, die den Schluck gefälliger macht. Der Verzicht auf die Dosage ist keine Mode, sondern ein Bekenntnis: Dieser Wein kommt genau so ins Glas, wie er entstanden ist – mit seiner schneidenden Säure, seiner Spannung, die nicht nachlässt, und seinen Kanten, die wir nicht abschleifen wollten.</p><p>Es ist, als würde man sich ungeschminkt zeigen. Das geht nur, wenn man vorher gut gearbeitet hat – im Weinberg, bei der Lese, an der Presse. Es gibt keine Nachspielzeit, in der man noch etwas retten könnte. Die Dosage ist die letzte Chance, sich selbst zu verzeihen. Wir haben sie bewusst nicht genutzt.</p>`);
+  `<p>Non aggiungiamo zuccheri al dosaggio finale. Per noi lo zero dosaggio non è una moda, è una scelta precisa: lasciare che il vino si presenti schietto, nudo, e che il nostro lavoro affiori nei dettagli, come una trama di luce sulla pelle.</p><p>L’equilibrio che cerchiamo prende forma prima, non in un ultimo tocco di dolcezza: in vigna, nella scelta del giorno di raccolta, alla pressa e nel lavoro in cantina. Ogni decisione prepara la successiva, fino all’affinamento sui lieviti. È lì che mettiamo alla prova sensibilità e competenza, perché il carattere del vino incontri il piacere del sorso.</p>`,
+  `<p>We add no sugar at the final dosage. For us zero dosage isn’t a trend, it’s a deliberate choice: to let the wine show itself frank and naked, and let our work surface in the details, like a weave of light on skin.</p><p>The balance we look for takes shape earlier, not in a last touch of sweetness: in the vineyard, in choosing the day to pick, at the press and in our work in the cellar. Each decision prepares the next, right up to ageing on the lees. That is where we put our sensitivity and skill to the test, so that the character of the wine meets the pleasure of the sip.</p>`,
+  `<p>Bei der finalen Dosage setzen wir keinen Zucker zu. Der Verzicht auf die Dosage ist für uns keine Mode, sondern eine bewusste Entscheidung: Der Wein soll sich unverstellt und pur zeigen, und unsere Arbeit soll in den Details hervortreten – wie ein Spiel aus Licht auf der Haut.</p><p>Die Balance, die wir suchen, entsteht früher, nicht durch einen letzten Hauch Süße: im Weinberg, bei der Wahl des Lesetags, an der Presse und bei der Arbeit im Keller. Jede Entscheidung bereitet die nächste vor, bis hin zur Reifung auf der Hefe. Dort stellen wir Gespür und Können auf die Probe, damit der Charakter des Weins dem Genuss des Schlucks begegnet.</p>`);
 T("sc.motto",
   `Un anno solo. Nessuna aggiunta. Nessuna correzione. Nessuna scorciatoia.`,
   `One vintage. No additions. No corrections. No shortcuts.`,
@@ -1184,9 +1184,9 @@ T("wi.d2",
   `Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.<br>Sounds like Walk on the Wild Side - Lou Reed`,
   `Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.<br>Klingt wie Walk on the Wild Side - Lou Reed`);
 T("wi.d3",
-  `Grasparossa. Metodo Classico. Rosé. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.<br>Suona come Foxy Lady - Jimi Hendrix`,
-  `Grasparossa. Metodo Classico. Rosé. Perfect for any occasion, from lunch to dinner to aperitivo.<br>Sounds like Foxy Lady - Jimi Hendrix`,
-  `Grasparossa. Metodo Classico. Rosé. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.<br>Klingt wie Foxy Lady - Jimi Hendrix`);
+  `Grasparossa. Metodo Classico. Rosé nature. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.<br>Suona come Foxy Lady - Jimi Hendrix`,
+  `Grasparossa. Metodo Classico. Rosé nature. Perfect for any occasion, from lunch to dinner to aperitivo.<br>Sounds like Foxy Lady - Jimi Hendrix`,
+  `Grasparossa. Metodo Classico. Rosé nature. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.<br>Klingt wie Foxy Lady - Jimi Hendrix`);
 T("wi.d4",
   `Sorbara. Metodo Classico. Fresco ma morbido. Strano perché fatto in collina.<br>Suona come Ziggy Stardust - David Bowie`,
   `Sorbara. Metodo Classico. Fresh yet soft. Unusual, because it is made in the hills.<br>Sounds like Ziggy Stardust - David Bowie`,
@@ -1278,9 +1278,9 @@ T("id.h",
   `Identität`);
 
 T("id.1p",
-  `Più che produrre, creiamo vini. Il nostro lavoro è al contempo meditazione, spazio d’arte e riflessione: è la nostra vita.`,
-  `Rather than producing wine, we create it. Our work is meditation, art and reflection at once: it is our life.`,
-  `Wir produzieren keine Weine, wir kreieren sie. Unsere Arbeit ist Meditation, Kunst und Besinnung zugleich: Sie ist unser Leben.`);
+  `Più che produrre, creiamo vini. Il nostro lavoro è al contempo meditazione, spazio d’arte e riflessione: è la nostra vita, il nostro ikigai.`,
+  `Rather than producing wine, we create it. Our work is meditation, art and reflection at once: it is our life, our ikigai.`,
+  `Wir produzieren keine Weine, wir kreieren sie. Unsere Arbeit ist Meditation, Kunst und Besinnung zugleich: Sie ist unser Leben, unser Ikigai.`);
 
 T("id.4h",
   `SoloUva`,
@@ -1293,9 +1293,9 @@ T("id.4p",
   `Für die zweite Gärung verwenden wir weder Rohr- noch Rübenzucker, sondern ausschließlich den Most unserer eigenen Trauben. Wir vereinen in der Flasche Grundweine und Moste verschiedener Rebsorten und schaffen so lebendige Cuvées.`);
 
 T("id.5p",
-  `Gestiamo circa 6,5 ettari di vigneti a conduzione biologica. Senza chimica, la difesa dura meno e il margine d’errore si azzera: tutto si gioca sul monitoraggio delle piante, sulla prevenzione e sul lavoro quotidiano in campo.`,
-  `We farm about 6.5 hectares of vineyards organically. Without chemicals, protection lasts less and the margin for error drops to zero: everything depends on monitoring the vines, on prevention and on daily work in the vineyard.`,
-  `Wir bewirtschaften rund 6,5 Hektar Weinberge biologisch. Ohne Chemie hält der Pflanzenschutz kürzer und es bleibt kein Spielraum für Fehler: Alles hängt von der Beobachtung der Reben, der Vorbeugung und der täglichen Arbeit im Weinberg ab.`);
+  `Gestiamo circa 6,5 ettari di vigneti a conduzione biologica. Per noi la difesa del vigneto inizia dall’osservazione: monitorare le piante, seguirne lo sviluppo nel corso delle stagioni e intervenire al momento giusto. È un lavoro quotidiano, fatto di prevenzione, attenzione ai dettagli e presenza in campo.`,
+  `We farm about 6.5 hectares of vineyards organically. For us, protecting the vineyard starts with observation: monitoring the vines, following their growth through the seasons and stepping in at the right moment. It is daily work, made of prevention, attention to detail and being out among the vines.`,
+  `Wir bewirtschaften rund 6,5 Hektar Weinberge biologisch. Für uns beginnt der Schutz des Weinbergs mit dem Beobachten: die Reben im Blick behalten, ihre Entwicklung im Lauf der Jahreszeiten verfolgen und im richtigen Moment eingreifen. Das ist tägliche Arbeit – Vorbeugung, Liebe zum Detail und Präsenz im Weinberg.`);
 
 T("id.6p",
   `Dalla vigna al calice, ci siamo solo noi. Curiamo e viviamo l'intera creazione internamente, senza delegare.`,
@@ -1448,9 +1448,9 @@ T("vi.motto",
   `«Wir existieren, um zu genießen. Um unser Terroir zu deuten und auszukosten. Um jene Verbindung von Kunst, Natur und Leidenschaft in Flaschen zu füllen, die im Weinberg entsteht und sich im Glas ausdrückt. […]<br>Schönheit ist eine Harmonie, bei der nichts verändert werden kann, ohne sie zu verschlechtern.»`);
 
 T("sc.1p",
-  `<p>Ogni vino resta sé stesso. Non c'è una riserva di annate precedenti tenuta da parte per raddrizzare un anno storto, non c'è un lotto generoso chiamato a coprire un lotto magro, non c'è nessuna costruzione che renda una vendemmia somigliante a quella precedente. Quello che il vigneto ha consegnato, lo firmiamo. Ogni bottiglia è millesimata perché ogni bottiglia risponde a un anno solo, con le sue piogge, le sue notti calde, i suoi errori e le sue grazie.</p><p>È una scelta scomoda. Significa che un'annata difficile resterà un'annata difficile, e che dovremo avere il coraggio di dirlo. Ma significa anche che quando un anno è grande, lo è davvero — non perché lo abbiamo aiutato, ma perché lo era.</p>`,
-  `<p>Every wine is true to itself. There are no reserve wines from older vintages set aside to straighten out a crooked year, no generous lot called in to cover a lean one, no blending to make one harvest resemble the last. What the vineyard gives us, we put our name to. Every bottle carries a vintage, because every bottle answers to a single year: its rains, its warm nights, its mistakes and its moments of grace.</p><p>It isn’t the comfortable choice. It means a difficult vintage will stay a difficult vintage, and that we’ll need the courage to say so. But it also means that when a year is great, it truly is — not because we helped it, but because it was.</p>`,
-  `<p>Jeder Wein bleibt er selbst. Es gibt keine Reserve älterer Jahrgänge, die beiseitegelegt wird, um ein schiefes Jahr geradezurücken, keine großzügige Partie, die eine magere ausgleichen soll, keine Konstruktion, die eine Lese der vorherigen gleichen lässt. Was der Weinberg uns gibt, unterschreiben wir. Jede Flasche ist ein Jahrgangswein, weil jede Flasche nur einem einzigen Jahr antwortet – mit seinem Regen, seinen warmen Nächten, seinen Fehlern und seinen Gnaden.</p><p>Es ist eine unbequeme Entscheidung. Sie bedeutet, dass ein schwieriger Jahrgang ein schwieriger Jahrgang bleibt und dass wir den Mut haben müssen, das zu sagen. Sie bedeutet aber auch: Wenn ein Jahrgang großartig ist, dann ist er das wirklich – nicht, weil wir nachgeholfen haben, sondern weil es so war.</p>`);
+  `<p>Ogni annata ha una voce propria. Scegliamo di non assemblare vendemmie diverse per lasciare che ciascuna racconti la sua storia: le sue piogge, le sue notti calde, le sue difficoltà e le sue grazie. Ogni bottiglia è millesimata perché nasce dall’incontro tra l'annata e la nostra interpretazione.</p><p>È una scelta scomoda. Ogni vendemmia diventa una sfida in tre atti: osservare, comprendere e dare forma a ciò che il vigneto ci consegna. Non cerchiamo vini identici, ma un’espressione del nostro territorio ogni volta riconoscibile e compiuta, capace di unire il carattere dell’annata al piacere del calice. Questo è quello che firmiamo. Questo è quello che racchiudiamo in bottiglia.</p>`,
+  `<p>Every vintage has a voice of its own. We choose not to blend different harvests, so that each one can tell its own story: its rains, its warm nights, its hardships and its moments of grace. Every bottle carries a vintage, because it is born from the meeting between the year and our interpretation of it.</p><p>It isn’t the comfortable choice. Every harvest becomes a challenge in three acts: observing, understanding and giving shape to what the vineyard hands us. We aren’t after identical wines, but an expression of our land that is recognisable and complete every time, uniting the character of the vintage with the pleasure of the glass. This is what we put our name to. This is what we seal in the bottle.</p>`,
+  `<p>Jeder Jahrgang hat seine eigene Stimme. Wir verschneiden bewusst keine verschiedenen Lesen, damit jede ihre eigene Geschichte erzählen kann: ihren Regen, ihre warmen Nächte, ihre Schwierigkeiten und ihre Gnaden. Jede Flasche ist ein Jahrgangswein, weil sie aus der Begegnung zwischen dem Jahrgang und unserer Interpretation entsteht.</p><p>Es ist eine unbequeme Entscheidung. Jede Lese wird zu einer Herausforderung in drei Akten: beobachten, verstehen und dem, was uns der Weinberg anvertraut, Form geben. Wir suchen keine identischen Weine, sondern einen Ausdruck unseres Terroirs, der jedes Mal wiedererkennbar und vollendet ist und den Charakter des Jahrgangs mit dem Genuss im Glas verbindet. Dafür stehen wir mit unserem Namen. Das ist es, was wir in die Flasche bringen.</p>`);
 
 T("wi.d6",
   `Grasparossa ancestrale. Frizzante, rosso, tannico. La pecora nera del gruppo. Nasce per sgrassare il brodo dei tortellini.<br>Suona come London Calling - The Clash`,
@@ -1485,7 +1485,7 @@ T("52-9.vetrina", "Il Trebbiano Modenese dà l'acidità. Il Trebbiano di Spagna 
 T("150-9-blanc-de-noirs.suona", "Suona come: Walk on the Wild Side - Lou Reed", "Sounds like: Walk on the Wild Side - Lou Reed", "Klingt wie: Walk on the Wild Side - Lou Reed");
 T("150-9-blanc-de-noirs.vetrina", "Grasparossa. Metodo Classico. Ma blanc de noirs. Se non te lo dicono sembra di bere champagne.", "Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.", "Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.");
 T("150-9-rose.suona", "Suona come: Foxy Lady - Jimi Hendrix", "Sounds like: Foxy Lady - Jimi Hendrix", "Klingt wie: Foxy Lady - Jimi Hendrix");
-T("150-9-rose.vetrina", "Grasparossa. Metodo Classico. Rosé. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.", "Grasparossa. Metodo Classico. Rosé. Perfect for any occasion, from lunch to dinner to aperitivo.", "Grasparossa. Metodo Classico. Rosé. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.");
+T("150-9-rose.vetrina", "Grasparossa. Metodo Classico. Rosé nature. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.", "Grasparossa. Metodo Classico. Rosé nature. Perfect for any occasion, from lunch to dinner to aperitivo.", "Grasparossa. Metodo Classico. Rosé nature. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.");
 T("711-25.suona", "Suona come: Ziggy Stardust - David Bowie", "Sounds like: Ziggy Stardust - David Bowie", "Klingt wie: Ziggy Stardust - David Bowie");
 T("711-25.vetrina", "Sorbara. Metodo Classico. Fresco ma morbido. Strano perché fatto in collina.", "Sorbara. Metodo Classico. Fresh yet soft. Unusual, because it is made in the hills.", "Sorbara. Metodo Classico. Frisch, aber weich. Ungewöhnlich, weil er in den Hügeln entsteht.");
 T("150-9-711-25.suona", "Suona come: Anti-Pope - The Damned", "Sounds like: Anti-Pope - The Damned", "Klingt wie: Anti-Pope - The Damned");
