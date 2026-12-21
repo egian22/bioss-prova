@@ -1,0 +1,73 @@
+# Hosting Aruba (Apache). Generato da strumenti/genera-pagine-vini-prova.js: non modificare a mano.
+AddDefaultCharset utf-8
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# biosswine.com senza www -> www.biosswine.com (stesso percorso)
+RewriteCond %{HTTP_HOST} ^biosswine\.com$ [NC]
+RewriteRule ^(.*)$ https://www.biosswine.com/$1 [R=301,L]
+
+# la radice va alla versione italiana; i vecchi indirizzi vanno ai nuovi
+RewriteRule ^(index\.html)?$ /it/ [R=301,L]
+RewriteRule ^enoturismo/?$ /it/enoturismo/ [R=301,L]
+RewriteRule ^privacy\.html$ /it/privacy/ [R=301,L]
+RewriteRule ^1509rose/?$ /it/vini/1509-rose/ [R=301,L]
+RewriteRule ^schedetecniche/1509rose/?$ /it/schede-tecniche/1509-rose/ [R=301,L]
+RewriteRule ^1509blancdenoirs/?$ /it/vini/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^schedetecniche/1509blancdenoirs/?$ /it/schede-tecniche/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^150971125rose/?$ /it/vini/1509-71125-rose/ [R=301,L]
+RewriteRule ^schedetecniche/150971125rose/?$ /it/schede-tecniche/1509-71125-rose/ [R=301,L]
+RewriteRule ^529blancdeblancs/?$ /it/vini/529-blancdeblancs/ [R=301,L]
+RewriteRule ^schedetecniche/529blancdeblancs/?$ /it/schede-tecniche/529-blancdeblancs/ [R=301,L]
+RewriteRule ^71125blancdenoirs/?$ /it/vini/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^schedetecniche/71125blancdenoirs/?$ /it/schede-tecniche/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^affinato/?$ /it/vini/affinato/ [R=301,L]
+RewriteRule ^schedetecniche/affinato/?$ /it/schede-tecniche/affinato/ [R=301,L]
+RewriteRule ^en/enoturismo/?$ /en/wine-tastings/ [R=301,L]
+RewriteRule ^en/privacy\.html$ /en/privacy/ [R=301,L]
+RewriteRule ^en/1509rose/?$ /en/wines/1509-rose/ [R=301,L]
+RewriteRule ^en/schedetecniche/1509rose/?$ /en/technical-sheets/1509-rose/ [R=301,L]
+RewriteRule ^en/1509blancdenoirs/?$ /en/wines/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^en/schedetecniche/1509blancdenoirs/?$ /en/technical-sheets/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^en/150971125rose/?$ /en/wines/1509-71125-rose/ [R=301,L]
+RewriteRule ^en/schedetecniche/150971125rose/?$ /en/technical-sheets/1509-71125-rose/ [R=301,L]
+RewriteRule ^en/529blancdeblancs/?$ /en/wines/529-blancdeblancs/ [R=301,L]
+RewriteRule ^en/schedetecniche/529blancdeblancs/?$ /en/technical-sheets/529-blancdeblancs/ [R=301,L]
+RewriteRule ^en/71125blancdenoirs/?$ /en/wines/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^en/schedetecniche/71125blancdenoirs/?$ /en/technical-sheets/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^en/affinato/?$ /en/wines/affinato/ [R=301,L]
+RewriteRule ^en/schedetecniche/affinato/?$ /en/technical-sheets/affinato/ [R=301,L]
+RewriteRule ^de/enoturismo/?$ /de/weinverkostung/ [R=301,L]
+RewriteRule ^de/privacy\.html$ /de/datenschutz/ [R=301,L]
+RewriteRule ^de/1509rose/?$ /de/weine/1509-rose/ [R=301,L]
+RewriteRule ^de/schedetecniche/1509rose/?$ /de/datenblaetter/1509-rose/ [R=301,L]
+RewriteRule ^de/1509blancdenoirs/?$ /de/weine/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^de/schedetecniche/1509blancdenoirs/?$ /de/datenblaetter/1509-blancdenoirs/ [R=301,L]
+RewriteRule ^de/150971125rose/?$ /de/weine/1509-71125-rose/ [R=301,L]
+RewriteRule ^de/schedetecniche/150971125rose/?$ /de/datenblaetter/1509-71125-rose/ [R=301,L]
+RewriteRule ^de/529blancdeblancs/?$ /de/weine/529-blancdeblancs/ [R=301,L]
+RewriteRule ^de/schedetecniche/529blancdeblancs/?$ /de/datenblaetter/529-blancdeblancs/ [R=301,L]
+RewriteRule ^de/71125blancdenoirs/?$ /de/weine/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^de/schedetecniche/71125blancdenoirs/?$ /de/datenblaetter/71125-blancdenoirs/ [R=301,L]
+RewriteRule ^de/affinato/?$ /de/weine/affinato/ [R=301,L]
+RewriteRule ^de/schedetecniche/affinato/?$ /de/datenblaetter/affinato/ [R=301,L]
+RewriteRule ^en/index\.html$ /en/ [R=301,L]
+RewriteRule ^de/index\.html$ /de/ [R=301,L]
+
+# cache del browser: immagini, font e PDF a lungo, pagine sempre fresche
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/pdf "access plus 1 week"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml text/xml application/xml text/plain
+</IfModule>
