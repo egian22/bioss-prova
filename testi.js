@@ -492,7 +492,7 @@ T("vino.visit",
 T("vino.pdf",
   `Scarica la scheda tecnica (PDF)`,
   `Download the technical sheet (PDF)`,
-  `Technisches Datenblatt herunterladen (PDF, auf Italienisch)`);
+  `Technisches Datenblatt herunterladen (PDF)`);
 T("vino.others",
   `Gli altri vini`,
   `The other wines`,
@@ -1207,6 +1207,10 @@ T("ftn.faq", `FAQ`, `FAQ`, `FAQ`);
 T("ftn.termini", `Termini e condizioni`, `Terms and conditions`, `Allgemeine Geschäftsbedingungen`);
 T("ftn.privacy", `Privacy Policy`, `Privacy Policy`, `Datenschutz`);
 T("ftn.cookie", `Cookie Policy`, `Cookie Policy`, `Cookie-Richtlinie`);
+T("ftn.legale",
+  `BiòSS<br>Az. Ag. Filippo Gianaroli<br>P.IVA 02979890361<br>MO 348375<br>Via Rolda 89/b, 41014 Castelvetro di Modena (MO), Italia<br><a href="mailto:info@biosswine.com">info@biosswine.com</a><br><a href="tel:+393357374872">+39 335 737 4872</a> (Filippo)`,
+  `BiòSS<br>Az. Ag. Filippo Gianaroli<br>VAT no. IT02979890361<br>MO 348375<br>Via Rolda 89/b, 41014 Castelvetro di Modena (MO), Italy<br><a href="mailto:info@biosswine.com">info@biosswine.com</a><br><a href="tel:+393357374872">+39 335 737 4872</a> (Filippo)`,
+  `BiòSS<br>Az. Ag. Filippo Gianaroli<br>USt-IdNr. IT02979890361<br>MO 348375<br>Via Rolda 89/b, 41014 Castelvetro di Modena (MO), Italien<br><a href="mailto:info@biosswine.com">info@biosswine.com</a><br><a href="tel:+393357374872">+39 335 737 4872</a> (Filippo)`);
 T("ftn.preferenze", `Preferenze Cookie`, `Cookie preferences`, `Cookie-Einstellungen`);
 
 /* ---------- PROVA: didascalie dell'apertura "racconto" ---------- */
@@ -1318,9 +1322,9 @@ T("wi.h",
   `Die Weine`);
 
 T("wi.p",
-  `I nostri Metodi Classici da uve autoctone hanno un carattere più gastronomico di quelli da Chardonnay e Pinot Nero: dove questi cercano morbidezza, cremosità e note di pasticceria, BiòSS porta una prevalenza di frutti e fiori, esprimendo un profilo più territoriale e gastronomico. L'acidità di Grasparossa, Sorbara e Trebbiani è più sfaccettata, la mineralità dei suoli calcarei e argillosi di Castelvetro più decisa, e i tannini del Grasparossa danno la struttura per accompagnare salumi, carni e piatti ricchi.`,
-  `Our Metodo Classico wines from native grapes are more food-friendly than those made from Chardonnay and Pinot Noir. Where those lean towards softness, creaminess and pastry notes, BiòSS is mostly about fruit and flowers, with a profile shaped by its land and made for the table. The acidity of Grasparossa, Sorbara and our two Trebbiano varieties is more layered, the minerality of Castelvetro’s limestone and clay soils more pronounced, and Grasparossa’s tannins give the wines the structure to stand up to charcuterie, meat and rich dishes.`,
-  `Unsere Metodo-Classico-Weine aus autochthonen Trauben passen besser zum Essen als jene aus Chardonnay und Pinot Noir. Wo diese auf Weichheit, Cremigkeit und Gebäcknoten setzen, bringt BiòSS vor allem Frucht und Blüten ins Glas – mit einem Profil, das von seinem Terroir geprägt und für den Tisch gemacht ist. Die Säure von Grasparossa, Sorbara und unseren beiden Trebbiano-Sorten ist vielschichtiger, die Mineralität der Kalk- und Tonböden von Castelvetro ausgeprägter, und die Tannine des Grasparossa geben den Weinen die Struktur, um bei Prosciutto, Fleisch und kräftigen Gerichten zu bestehen.`);
+  `I nostri Metodi Classici da uve autoctone hanno un carattere più gastronomico di quelli da Chardonnay e Pinot Nero: dove questi cercano morbidezza, cremosità e note di pasticceria, BiòSS porta una prevalenza di frutti e fiori, esprimendo un profilo più territoriale. L'acidità di Grasparossa, Sorbara e Trebbiani è più sfaccettata, la mineralità dei suoli calcarei e argillosi di Castelvetro più decisa, e i tannini del Grasparossa danno la struttura per accompagnare salumi, carni e piatti ricchi.`,
+  `Our Metodo Classico wines from native grapes are more food-friendly than those made from Chardonnay and Pinot Noir. Where those lean towards softness, creaminess and pastry notes, BiòSS is mostly about fruit and flowers, with a profile shaped by its land. The acidity of Grasparossa, Sorbara and our two Trebbiano varieties is more layered, the minerality of Castelvetro’s limestone and clay soils more pronounced, and Grasparossa’s tannins give the wines the structure to stand up to charcuterie, meat and rich dishes.`,
+  `Unsere Metodo-Classico-Weine aus autochthonen Trauben passen besser zum Essen als jene aus Chardonnay und Pinot Noir. Wo diese auf Weichheit, Cremigkeit und Gebäcknoten setzen, bringt BiòSS vor allem Frucht und Blüten ins Glas – mit einem Profil, das von seinem Terroir geprägt ist. Die Säure von Grasparossa, Sorbara und unseren beiden Trebbiano-Sorten ist vielschichtiger, die Mineralität der Kalk- und Tonböden von Castelvetro ausgeprägter, und die Tannine des Grasparossa geben den Weinen die Struktur, um bei Prosciutto, Fleisch und kräftigen Gerichten zu bestehen.`);
 
 T("mu.h",
   `Mulsum`,
