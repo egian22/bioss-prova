@@ -131,7 +131,7 @@ T("id.3h",
 T("id.3p",
   `Creiamo solo Metodo Classico. Non seguiamo una moda, ma una vocazione. La nostra terra ha una profonda eredità di bolla: ne abbracciamo l'anima per evolverne la forma.`,
   `We create only Metodo Classico. We follow a calling, not a trend. Our land has a deep heritage of sparkling wine: we embrace its soul to evolve its form.`,
-  `Wir machen nur eines: Metodo Classico. Nicht aus Mode, sondern aus Berufung. Schaumweine haben in unserer Region eine lange Tradition – wir bewahren ihre Seele und geben ihr eine neue Form.`);
+  `Wir erzeugen ausschließlich Metodo Classico. Nicht aus Mode, sondern aus Berufung. Schaumweine haben in unserer Region eine lange Tradition – wir bewahren ihre Seele und geben ihr eine neue Form.`);
 T("id.5h",
   `Viticoltura biologica`,
   `Organic viticulture`,
@@ -144,7 +144,7 @@ T("id.more", `Scopri chi siamo`, `Discover who we are`, `Mehr über uns`);
 T("do.p",
   `Abbiamo appena iniziato.<br>Ampliamento infrastrutturale previsto.<br>Ampliamento della produzione.<br>Continua evoluzione e ricerca.<br>Ogni anno teniamo in parallelo delle piccole produzioni pilota per guidare le scelte del futuro.`,
   `We have only just begun.<br>An expansion of our facilities is planned.<br>An increase in production.<br>Continuous evolution and research.<br>Every year we run small pilot productions in parallel, to guide the choices of the future.`,
-  `Wir haben gerade erst begonnen.<br>Ein Ausbau der Infrastruktur ist geplant.<br>Ausbau der Produktion.<br>Ständige Weiterentwicklung und Forschung.<br>Jedes Jahr führen wir parallel kleine Pilotproduktionen, um die Entscheidungen der Zukunft zu lenken.`);
+  `Wir haben gerade erst begonnen.<br>Ein Ausbau der Infrastruktur ist geplant.<br>Eine Steigerung der Produktion.<br>Ständige Weiterentwicklung und Forschung.<br>Jedes Jahr führen wir parallel kleine Pilotproduktionen, um die Entscheidungen der Zukunft zu lenken.`);
 
 
 /* ---------- HOME · I SETTE VALORI ---------- */
@@ -249,7 +249,7 @@ T("vi.3h",
 T("vi.3p",
   `La degustazione dei nostri Metodo Classico, particella per particella.`,
   `A tasting of our Metodo Classico, parcel by parcel.`,
-  `Eine Verkostung unserer Metodo Classico, Parzelle für Parzelle.`);
+  `Eine Verkostung unserer Metodo-Classico-Weine, Parzelle für Parzelle.`);
 T("vi.call",
   `Chiama +39 335 737 4872`,
   `Call +39 335 737 4872`,
@@ -564,7 +564,7 @@ T("52-9.dens",
 // Produzione
 T("52-9.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("52-9.vend",
@@ -673,7 +673,7 @@ T("150-9-blanc-de-noirs.dens",
 // Produzione
 T("150-9-blanc-de-noirs.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("150-9-blanc-de-noirs.vend",
@@ -782,7 +782,7 @@ T("150-9-rose.dens",
 // Produzione
 T("150-9-rose.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("150-9-rose.vend",
@@ -886,7 +886,7 @@ T("711-25.dens",
 // Produzione
 T("711-25.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("711-25.vend",
@@ -990,7 +990,7 @@ T("150-9-711-25.dens",
 // Produzione
 T("150-9-711-25.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("150-9-711-25.vend",
@@ -1099,7 +1099,7 @@ T("affinato.dens",
 // Produzione
 T("affinato.prod",
   `80 quintali per ettaro`,
-  `80 quintals per hectare`,
+  `8,000 kg per hectare`,
   `80 Doppelzentner pro Hektar`);
 // Vendemmia
 T("affinato.vend",
@@ -1150,9 +1150,9 @@ T("pr.1",
   `<h2>Data controller</h2><p>Azienda agricola semplice Filippo Gianaroli, Via Rolda 89/b, 41014 Castelvetro di Modena (MO), Italy. VAT no. IT02979890361. Email: <a href="mailto:info@biosswine.com">info@biosswine.com</a>.</p>`,
   `<h2>Verantwortlicher</h2><p>Azienda agricola semplice Filippo Gianaroli, Via Rolda 89/b, 41014 Castelvetro di Modena (MO), Italien. USt-IdNr. IT02979890361. E-Mail: <a href="mailto:info@biosswine.com">info@biosswine.com</a>.</p>`);
 T("pr.2",
-  `<h2>Navigazione sul sito e cookie</h2><p>Il sito non utilizza cookie, né strumenti di statistica, profilazione o pubblicità, e non carica contenuti da servizi esterni: anche i caratteri tipografici sono ospitati sul nostro server.</p><p>Il fornitore del servizio di hosting, Aruba S.p.A. (Italia), registra automaticamente alcuni dati tecnici necessari al funzionamento e alla sicurezza del sito, come l'indirizzo IP e l'orario della visita, che vengono conservati per il tempo strettamente necessario.</p><p>La lingua che scegliete viene ricordata solo nel vostro browser (memoria locale) e non ci viene inviata.</p>`,
-  `<h2>Browsing the website and cookies</h2><p>The website does not use cookies or any analytics, profiling or advertising tools, and it does not load content from external services: even the fonts are hosted on our own server.</p><p>The hosting provider, Aruba S.p.A. (Italy), automatically records some technical data needed to run and secure the website, such as the IP address and the time of the visit, which are kept only for as long as strictly necessary.</p><p>The language you choose is remembered only in your browser (local storage) and is not sent to us.</p>`,
-  `<h2>Nutzung der Website und Cookies</h2><p>Die Website verwendet keine Cookies und keine Analyse-, Profiling- oder Werbewerkzeuge und lädt keine Inhalte von externen Diensten: Auch die Schriften liegen auf unserem eigenen Server.</p><p>Der Hosting-Anbieter, Aruba S.p.A. (Italien), speichert automatisch einige technische Daten, die für den Betrieb und die Sicherheit der Website nötig sind, etwa die IP-Adresse und den Zeitpunkt des Besuchs. Sie werden nur so lange wie unbedingt nötig aufbewahrt.</p><p>Die gewählte Sprache wird nur in Ihrem Browser (lokaler Speicher) gespeichert und nicht an uns übermittelt.</p>`);
+  `<h2>Navigazione sul sito e cookie</h2><p>Il sito non utilizza cookie, né strumenti di statistica, profilazione o pubblicità. I caratteri tipografici e le immagini sono ospitati sul nostro server, con un'unica eccezione: le ultime foto del nostro profilo Instagram nella pagina principale (vedi sotto).</p><p>Il fornitore del servizio di hosting, Aruba S.p.A. (Italia), registra automaticamente alcuni dati tecnici necessari al funzionamento e alla sicurezza del sito, come l'indirizzo IP e l'orario della visita, che vengono conservati per il tempo strettamente necessario.</p><p>La lingua che scegliete viene ricordata solo nel vostro browser (memoria locale) e non ci viene inviata.</p><h2>Foto da Instagram</h2><p>Per mostrare nella pagina principale le ultime foto di @bioss.wine usiamo il servizio Behold (behold.so). Quando aprite la pagina principale, il vostro browser scarica l'elenco delle foto e le immagini direttamente dai server di Behold, che ricevono così il vostro indirizzo IP e alcuni dati tecnici del browser. Behold tratta questi dati secondo la propria informativa sulla privacy. La base giuridica è il nostro legittimo interesse a mostrare la nostra attività su Instagram (art. 6, par. 1, lett. f del GDPR).</p>`,
+  `<h2>Browsing the website and cookies</h2><p>The website does not use cookies or any analytics, profiling or advertising tools. Fonts and images are hosted on our own server, with one exception: the latest photos from our Instagram profile on the home page (see below).</p><p>The hosting provider, Aruba S.p.A. (Italy), automatically records some technical data needed to run and secure the website, such as the IP address and the time of the visit, which are kept only for as long as strictly necessary.</p><p>The language you choose is remembered only in your browser (local storage) and is not sent to us.</p><h2>Photos from Instagram</h2><p>To show the latest photos from @bioss.wine on the home page we use the Behold service (behold.so). When you open the home page, your browser downloads the list of photos and the images directly from Behold’s servers, which therefore receive your IP address and some technical data about your browser. Behold processes this data according to its own privacy policy. The legal basis is our legitimate interest in showing our activity on Instagram (Art. 6(1)(f) GDPR).</p>`,
+  `<h2>Nutzung der Website und Cookies</h2><p>Die Website verwendet keine Cookies und keine Analyse-, Profiling- oder Werbewerkzeuge. Schriften und Bilder liegen auf unserem eigenen Server, mit einer Ausnahme: die neuesten Fotos unseres Instagram-Profils auf der Startseite (siehe unten).</p><p>Der Hosting-Anbieter, Aruba S.p.A. (Italien), speichert automatisch einige technische Daten, die für den Betrieb und die Sicherheit der Website nötig sind, etwa die IP-Adresse und den Zeitpunkt des Besuchs. Sie werden nur so lange wie unbedingt nötig aufbewahrt.</p><p>Die gewählte Sprache wird nur in Ihrem Browser (lokaler Speicher) gespeichert und nicht an uns übermittelt.</p><h2>Fotos von Instagram</h2><p>Um auf der Startseite die neuesten Fotos von @bioss.wine zu zeigen, nutzen wir den Dienst Behold (behold.so). Wenn Sie die Startseite öffnen, lädt Ihr Browser die Fotoliste und die Bilder direkt von den Servern von Behold. Behold erhält dabei Ihre IP-Adresse und einige technische Daten Ihres Browsers und verarbeitet sie gemäß seiner eigenen Datenschutzerklärung. Rechtsgrundlage ist unser berechtigtes Interesse, unsere Aktivitäten auf Instagram zu zeigen (Art. 6 Abs. 1 lit. f DSGVO).</p>`);
 T("pr.3",
   `<h2>Richieste di contatto</h2><p>Se ci scrivete via email, ci chiamate o ci contattate su Instagram, usiamo i dati che ci fornite (nome, recapiti, contenuto del messaggio) solo per rispondervi e organizzare la visita. La base giuridica è l'esecuzione di misure richieste da voi prima di un'eventuale prenotazione (art. 6, par. 1, lett. b GDPR). Conserviamo questi dati per il tempo necessario a gestire la richiesta.</p>`,
   `<h2>Contact requests</h2><p>If you email us, call us or contact us on Instagram, we use the data you provide (name, contact details, content of the message) only to reply to you and to arrange your visit. The legal basis is taking steps at your request prior to a possible booking (Art. 6(1)(b) GDPR). We keep this data for as long as needed to handle your request.</p>`,
@@ -1162,26 +1162,26 @@ T("pr.4",
   `<h2>Bookings and payments</h2><p>Tasting bookings and payments take place on the SumUp Bookings platform, run by SumUp, which processes data according to its own privacy policy. We receive the data needed to manage the booking (name, contact details, date and number of people) and use it only to organise the visit and for the tax and accounting obligations required by law (Art. 6(1)(b) and (c) GDPR).</p>`,
   `<h2>Buchungen und Zahlungen</h2><p>Buchungen und Zahlungen für Verkostungen erfolgen über die Plattform SumUp Bookings, betrieben von SumUp, die die Daten gemäß ihrer eigenen Datenschutzerklärung verarbeitet. Wir erhalten die zur Verwaltung der Buchung nötigen Daten (Name, Kontaktdaten, Datum und Personenzahl) und verwenden sie nur zur Organisation des Besuchs und für gesetzliche Steuer- und Buchhaltungspflichten (Art. 6 Abs. 1 lit. b und c DSGVO).</p>`);
 T("pr.5",
-  `<h2>Link esterni e destinatari</h2><p>Il sito contiene link a Instagram, Google Maps, SumUp e al sito della FIVI: seguendo un link si passa a servizi di terzi, con le loro regole sulla privacy.</p><p>Non vendiamo né cediamo i vostri dati. Possono accedervi solo i fornitori tecnici citati (Aruba per l'hosting e SumUp) e, se necessario, il nostro consulente per gli adempimenti fiscali.</p>`,
-  `<h2>External links and recipients</h2><p>The website contains links to Instagram, Google Maps, SumUp and the FIVI website: following a link takes you to third-party services with their own privacy rules.</p><p>We do not sell or share your data. It can only be accessed by the technical providers mentioned (Aruba for hosting, and SumUp) and, where necessary, by our accountant for tax purposes.</p>`,
-  `<h2>Externe Links und Empfänger</h2><p>Die Website enthält Links zu Instagram, Google Maps, SumUp und zur Website der FIVI: Wenn Sie einem Link folgen, gelangen Sie zu Diensten Dritter mit eigenen Datenschutzregeln.</p><p>Wir verkaufen Ihre Daten nicht und geben sie nicht weiter. Zugriff haben nur die genannten technischen Dienstleister (Aruba für das Hosting und SumUp) und, falls nötig, unser Steuerberater.</p>`);
+  `<h2>Link esterni e destinatari</h2><p>Il sito contiene link a Instagram, Facebook, Google Maps, SumUp e al sito della FIVI: seguendo un link si passa a servizi di terzi, con le loro regole sulla privacy.</p><p>Non vendiamo né cediamo i vostri dati. Possono accedervi solo i fornitori tecnici citati (Aruba per l'hosting, Behold per le foto di Instagram e SumUp per le prenotazioni) e, se necessario, il nostro consulente per gli adempimenti fiscali.</p>`,
+  `<h2>External links and recipients</h2><p>The website contains links to Instagram, Facebook, Google Maps, SumUp and the FIVI website: following a link takes you to third-party services with their own privacy rules.</p><p>We do not sell or share your data. It can only be accessed by the technical providers mentioned (Aruba for hosting, Behold for the Instagram photos and SumUp for bookings) and, where necessary, by our accountant for tax purposes.</p>`,
+  `<h2>Externe Links und Empfänger</h2><p>Die Website enthält Links zu Instagram, Facebook, Google Maps, SumUp und zur Website der FIVI: Wenn Sie einem Link folgen, gelangen Sie zu Diensten Dritter mit eigenen Datenschutzregeln.</p><p>Wir verkaufen Ihre Daten nicht und geben sie nicht weiter. Zugriff haben nur die genannten technischen Dienstleister (Aruba für das Hosting, Behold für die Instagram-Fotos und SumUp für die Buchungen) und, falls nötig, unser Steuerberater.</p>`);
 T("pr.6",
   `<h2>I vostri diritti</h2><p>Potete chiedere in ogni momento l'accesso ai vostri dati, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità, e potete opporvi al trattamento, scrivendo a <a href="mailto:info@biosswine.com">info@biosswine.com</a>.</p><p>Avete inoltre il diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>).</p>`,
   `<h2>Your rights</h2><p>You can ask at any time for access to your data, rectification, erasure, restriction of processing and data portability, and you can object to processing, by writing to <a href="mailto:info@biosswine.com">info@biosswine.com</a>.</p><p>You also have the right to lodge a complaint with the Italian data protection authority, the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>), or with the authority in your country.</p>`,
   `<h2>Ihre Rechte</h2><p>Sie können jederzeit Auskunft über Ihre Daten, deren Berichtigung, Löschung, Einschränkung der Verarbeitung und Übertragbarkeit verlangen sowie der Verarbeitung widersprechen, indem Sie an <a href="mailto:info@biosswine.com">info@biosswine.com</a> schreiben.</p><p>Außerdem haben Sie das Recht, sich bei der italienischen Datenschutzbehörde, dem Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>), oder bei der Aufsichtsbehörde Ihres Landes zu beschweren.</p>`);
 T("pr.agg",
-  `Ultimo aggiornamento: ottobre 2026.`,
-  `Last updated: October 2026.`,
-  `Letzte Aktualisierung: Oktober 2026.`);
+  `Ultimo aggiornamento: dicembre 2026.`,
+  `Last updated: December 2026.`,
+  `Letzte Aktualisierung: Dezember 2026.`);
 
 /* ---------- PROVA: descrizioni delle bottiglie nella home (solo italiano) ---------- */
 T("wi.d1",
   `Il Trebbiano Modenese dà l'acidità. Il Trebbiano di Spagna ci mette la ciccia. Metodo Classico. Fresco, agrumato e spaziale sui lunghi affinamenti.<br>Suona come Helter Skelter - The Beatles`,
-  `Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and spacious with long ageing.<br>Sounds like Helter Skelter - The Beatles`,
+  `Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and out of this world after long ageing.<br>Sounds like Helter Skelter - The Beatles`,
   `Der Trebbiano Modenese bringt die Säure. Der Trebbiano di Spagna bringt Fleisch auf die Rippen. Metodo Classico. Frisch, zitrusfruchtig – und nach langer Reife einfach galaktisch.<br>Klingt wie Helter Skelter - The Beatles`);
 T("wi.d2",
   `Grasparossa. Metodo Classico. Ma blanc de noirs. Se non te lo dicono sembra di bere champagne.<br>Suona come Walk on the Wild Side - Lou Reed`,
-  `Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.<br>Sounds like Walk on the Wild Side - Lou Reed`,
+  `Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking Champagne.<br>Sounds like Walk on the Wild Side - Lou Reed`,
   `Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.<br>Klingt wie Walk on the Wild Side - Lou Reed`);
 T("wi.d3",
   `Grasparossa. Metodo Classico. Rosé nature. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.<br>Suona come Foxy Lady - Jimi Hendrix`,
@@ -1378,8 +1378,8 @@ T("st.h",
 
 T("st.p",
   `Ce la stiamo facendo. Siamo una realtà giovane e veniamo da tutt'altre vite.`,
-  `We’re creating it. We are a young winery and we come from completely different lives.`,
-  `Wir schreiben sie gerade selbst. Wir sind ein junges Weingut, und jeder von uns kommt aus einem ganz anderen Leben.`);
+  `We’re still writing it. We are a young winery and we come from completely different lives.`,
+  `Wir schreiben sie gerade erst. Wir sind ein junges Weingut, und jeder von uns kommt aus einem ganz anderen Leben.`);
 
 T("st.1h",
   `2015 — Il cambio di vita`,
@@ -1449,12 +1449,12 @@ T("vp.lingue",
 T("vi.motto",
   `«Esistiamo per godere. Per interpretare e assaporare il nostro terroir. Per imbottigliare quel connubio di arte, natura e passione che nasce in vigna e si esprime nel calice. […]<br>La bellezza è un'armonia tale che nulla può essere modificato se non in peggio.»`,
   `«We exist to enjoy. To interpret and savour our terroir. To bottle that union of art, nature and passion that is born in the vineyard and expressed in the glass. […]<br>Beauty is a harmony such that nothing can be changed except for the worse.»`,
-  `«Wir existieren, um zu genießen. Um unser Terroir zu deuten und auszukosten. Um jene Verbindung von Kunst, Natur und Leidenschaft in Flaschen zu füllen, die im Weinberg entsteht und sich im Glas ausdrückt. […]<br>Schönheit ist eine Harmonie, bei der nichts verändert werden kann, ohne sie zu verschlechtern.»`);
+  `„Wir existieren, um zu genießen. Um unser Terroir zu deuten und auszukosten. Um jene Verbindung von Kunst, Natur und Leidenschaft in Flaschen zu füllen, die im Weinberg entsteht und sich im Glas ausdrückt. […]<br>Schönheit ist eine Harmonie, bei der nichts verändert werden kann, ohne sie zu verschlechtern.“`);
 
 T("sc.1p",
   `<p>Ogni annata ha una voce propria. Scegliamo di non assemblare vendemmie diverse per lasciare che ciascuna racconti la sua storia: le sue piogge, le sue notti calde, le sue difficoltà e le sue grazie. Ogni bottiglia è millesimata perché nasce dall’incontro tra l'annata e la nostra interpretazione.</p><p>È una scelta scomoda. Ogni vendemmia diventa una sfida in tre atti: osservare, comprendere e dare forma a ciò che il vigneto ci consegna. Non cerchiamo vini identici, ma un’espressione del nostro territorio ogni volta riconoscibile e compiuta, capace di unire il carattere dell’annata al piacere del calice. Questo è quello che firmiamo. Questo è quello che racchiudiamo in bottiglia.</p>`,
   `<p>Every vintage has a voice of its own. We choose not to blend different harvests, so that each one can tell its own story: its rains, its warm nights, its hardships and its moments of grace. Every bottle is a single-vintage wine, born where the year meets our interpretation of it.</p><p>It isn’t the comfortable choice. Every harvest becomes a challenge in three acts: observing, understanding and giving shape to what the vineyard hands us. We’re not chasing identical wines. We want an expression of our land that is recognisable and complete every time, bringing together the character of the vintage and the pleasure of the glass. This is what we put our name to. This is what we seal in the bottle.</p>`,
-  `<p>Jeder Jahrgang hat seine eigene Stimme. Wir verschneiden bewusst keine verschiedenen Lesen, damit jede ihre eigene Geschichte erzählen kann: ihren Regen, ihre warmen Nächte, ihre Schwierigkeiten und ihre Gnaden. Jede Flasche ist ein Jahrgangswein, weil sie aus der Begegnung zwischen dem Jahrgang und unserer Interpretation entsteht.</p><p>Es ist eine unbequeme Entscheidung. Jede Lese wird zu einer Herausforderung in drei Akten: beobachten, verstehen und dem, was uns der Weinberg anvertraut, Form geben. Wir suchen keine identischen Weine, sondern einen Ausdruck unseres Terroirs, der jedes Mal wiedererkennbar und vollendet ist und den Charakter des Jahrgangs mit dem Genuss im Glas verbindet. Dafür stehen wir mit unserem Namen. Das ist es, was wir in die Flasche bringen.</p>`);
+  `<p>Jeder Jahrgang hat seine eigene Stimme. Wir verschneiden bewusst keine verschiedenen Lesen, damit jede ihre eigene Geschichte erzählen kann: ihren Regen, ihre warmen Nächte, ihre Mühen und ihre Glücksmomente. Jede Flasche ist ein Jahrgangswein, weil sie aus der Begegnung zwischen dem Jahrgang und unserer Interpretation entsteht.</p><p>Es ist eine unbequeme Entscheidung. Jede Lese wird zu einer Herausforderung in drei Akten: beobachten, verstehen und dem, was uns der Weinberg anvertraut, Form geben. Wir suchen keine identischen Weine, sondern einen Ausdruck unseres Terroirs, der jedes Mal wiedererkennbar und vollendet ist und den Charakter des Jahrgangs mit dem Genuss im Glas verbindet. Dafür stehen wir mit unserem Namen. Das ist es, was wir in die Flasche bringen.</p>`);
 
 T("wi.d6",
   `Grasparossa ancestrale. Frizzante, rosso, tannico. La pecora nera del gruppo. Nasce per sgrassare il brodo dei tortellini.<br>Suona come London Calling - The Clash`,
@@ -1485,9 +1485,9 @@ T("mu.l4", `bollicine, almeno, nate da ogni BiòSS-ape`, `bubbles, at least, fro
 
 /* >>> PROVA pagina vino (generato) */
 T("52-9.suona", "Suona come: Helter Skelter - The Beatles", "Sounds like: Helter Skelter - The Beatles", "Klingt wie: Helter Skelter - The Beatles");
-T("52-9.vetrina", "Il Trebbiano Modenese dà l'acidità. Il Trebbiano di Spagna ci mette la ciccia. Metodo Classico. Fresco, agrumato e spaziale sui lunghi affinamenti.", "Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and spacious with long ageing.", "Der Trebbiano Modenese bringt die Säure. Der Trebbiano di Spagna bringt Fleisch auf die Rippen. Metodo Classico. Frisch, zitrusfruchtig – und nach langer Reife einfach galaktisch.");
+T("52-9.vetrina", "Il Trebbiano Modenese dà l'acidità. Il Trebbiano di Spagna ci mette la ciccia. Metodo Classico. Fresco, agrumato e spaziale sui lunghi affinamenti.", "Trebbiano Modenese brings the acidity. Trebbiano di Spagna adds the flesh. Metodo Classico. Fresh, citrusy and out of this world after long ageing.", "Der Trebbiano Modenese bringt die Säure. Der Trebbiano di Spagna bringt Fleisch auf die Rippen. Metodo Classico. Frisch, zitrusfruchtig – und nach langer Reife einfach galaktisch.");
 T("150-9-blanc-de-noirs.suona", "Suona come: Walk on the Wild Side - Lou Reed", "Sounds like: Walk on the Wild Side - Lou Reed", "Klingt wie: Walk on the Wild Side - Lou Reed");
-T("150-9-blanc-de-noirs.vetrina", "Grasparossa. Metodo Classico. Ma blanc de noirs. Se non te lo dicono sembra di bere champagne.", "Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking champagne.", "Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.");
+T("150-9-blanc-de-noirs.vetrina", "Grasparossa. Metodo Classico. Ma blanc de noirs. Se non te lo dicono sembra di bere champagne.", "Grasparossa. Metodo Classico. But blanc de noirs. If nobody tells you, you would think you were drinking Champagne.", "Grasparossa. Metodo Classico. Aber Blanc de Noirs. Wenn es dir niemand sagt, glaubst du, Champagner zu trinken.");
 T("150-9-rose.suona", "Suona come: Foxy Lady - Jimi Hendrix", "Sounds like: Foxy Lady - Jimi Hendrix", "Klingt wie: Foxy Lady - Jimi Hendrix");
 T("150-9-rose.vetrina", "Grasparossa. Metodo Classico. Rosé nature. Perfetto per ogni situazione, dal pranzo alla cena all'aperitivo.", "Grasparossa. Metodo Classico. Rosé nature. Perfect for any occasion, from lunch to dinner to aperitivo.", "Grasparossa. Metodo Classico. Rosé nature. Perfekt für jede Gelegenheit, vom Mittagessen über das Abendessen bis zum Aperitif.");
 T("711-25.suona", "Suona come: Ziggy Stardust - David Bowie", "Sounds like: Ziggy Stardust - David Bowie", "Klingt wie: Ziggy Stardust - David Bowie");

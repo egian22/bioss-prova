@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BiòSS — Pagina non trovata</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F6F2EA">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    /* Pagina mostrata da Aruba quando un indirizzo non esiste (ErrorDocument 404 in .htaccess).
+       Scritta a mano: i percorsi partono da / perché la pagina può comparire a qualsiasi indirizzo. */
+    .p404 { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            gap: 28px; padding: 48px 24px; text-align: center; }
+    .p404__logo { width: 64px; height: auto; }
+    .p404__h { font-family: 'League Gothic', sans-serif; font-weight: 400; font-size: clamp(56px, 12vw, 120px);
+               line-height: .9; margin: 0; color: var(--red, #C6212A); }
+    .p404__lingue { display: grid; gap: 22px; max-width: 520px; }
+    .p404__lingua p { margin: 0 0 10px; font-family: 'PT Serif', serif; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <main class="p404">
+    <a href="/it/" aria-label="BiòSS — Le bollicine di Castelvetro"><img class="p404__logo" src="/assets/logo-mark.png" alt="BiòSS" width="64"></a>
+    <h1 class="p404__h">404</h1>
+    <div class="p404__lingue">
+      <div class="p404__lingua" lang="it">
+        <p>Questa pagina non esiste o è stata spostata.</p>
+        <a class="btn btn--solid" href="/it/">Torna al sito</a>
+      </div>
+      <div class="p404__lingua" lang="en">
+        <p>This page doesn’t exist or has been moved.</p>
+        <a class="btn" href="/en/">Back to the website</a>
+      </div>
+      <div class="p404__lingua" lang="de">
+        <p>Diese Seite existiert nicht oder wurde verschoben.</p>
+        <a class="btn" href="/de/">Zurück zur Website</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

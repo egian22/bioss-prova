@@ -1,8 +1,14 @@
 # Hosting Aruba (Apache). Generato da strumenti/genera-pagine-vini-prova.js: non modificare a mano.
 AddDefaultCharset utf-8
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
 RewriteEngine On
+
+# http -> https (anche dietro il proxy di Aruba)
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://www.biosswine.com/$1 [R=301,L]
 
 # biosswine.com senza www -> www.biosswine.com (stesso percorso)
 RewriteCond %{HTTP_HOST} ^biosswine\.com$ [NC]
